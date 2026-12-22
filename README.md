@@ -1,5 +1,5 @@
 # In progress
-# Microchip_APP055
+# Microchip_APP055 PIC32CX1025SG41128
 Exercise of AI coding<br>
 
 
